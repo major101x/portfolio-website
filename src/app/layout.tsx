@@ -20,7 +20,7 @@ export default function RootLayout({
       <body
         className={`${inter.className} bg-background text-text-primary antialiased`}
       >
-        <div className="max-w-2xl mx-auto px-6">
+        <div className="max-w-5xl mx-auto px-6">
           <Navigation />
           <main className="min-h-[calc(100vh-150px)] pt-12">{children}</main>
           <footer className="py-8 text-center text-sm text-text-secondary">
