@@ -2,29 +2,29 @@ import Link from "next/link";
 
 export default function Navigation() {
   return (
-    <div className=" w-full fixed top-0 left-0 z-50 bg-white border border-black">
-      <nav className="max-w-5xl mx-auto px-6 flex justify-between items-center py-4">
-        <Link href="/" className="font-bold text-lg tracking-tight">
+    <div className="fixed top-0 left-0 right-0 z-50 bg-background/50 backdrop-blur-lg border-b border-border/40">
+      <nav className="max-w-5xl mx-auto px-6 h-16 flex justify-between items-center">
+        <Link
+          href="/"
+          className="font-bold text-xl tracking-tight text-white hover:text-accent transition-colors duration-300"
+        >
           Major.
         </Link>
-        <div className="flex gap-6 text-sm font-medium text-text-secondary items-center">
-          <Link href="#" className="hover:text-primary transition-colors">
+        <div className="flex gap-8 text-sm font-medium text-text-secondary items-center">
+          <Link href="#" className="hover:text-white transition-colors">
             Home
           </Link>
-          <Link href="#work" className="hover:text-primary transition-colors">
+          <Link href="#work" className="hover:text-white transition-colors">
             Work
           </Link>
-          <Link
-            href="#process"
-            className="hover:text-primary transition-colors"
-          >
+          <Link href="#process" className="hover:text-white transition-colors">
             Process
           </Link>
           <Link
             href="#contact"
-            className="hover:text-primary transition-colors"
+            className="hidden sm:block px-4 py-2 bg-white text-black rounded-full hover:bg-gray-200 transition-all font-semibold"
           >
-            Contact
+            Hire me
           </Link>
         </div>
       </nav>

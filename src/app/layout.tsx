@@ -22,8 +22,8 @@ export default function RootLayout({
       >
         <div className="max-w-5xl mx-auto px-6">
           <Navigation />
-          <main className="min-h-[calc(100vh-150px)] pt-12">{children}</main>
-          <footer className="py-8 text-center text-sm text-text-secondary">
+          <main className="min-h-[calc(100vh-150px)] pt-24">{children}</main>
+          <footer className="py-12 text-center text-sm text-text-secondary border-t border-border/40 mt-20">
             © {new Date().getFullYear()} Major. All rights reserved.
           </footer>
         </div>

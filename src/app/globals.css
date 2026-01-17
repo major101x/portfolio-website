@@ -1,12 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --primary: #000000;
-  --text-primary: #111827;
-  --text-secondary: #4b5563;
-  --accent: #2563eb;
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --primary: #ffffff;
+  --text-primary: #ededed;
+  --text-secondary: #a1a1aa;
+  --accent: #3b82f6;
+  --surface: #171717;
+  --surface-highlight: #262626;
+  --border: #262626;
 }
 
 @theme {
@@ -16,6 +19,26 @@
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
   --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-surface-highlight: var(--surface-highlight);
+  --color-border: var(--border);
+
+  --animate-blob: blob 7s infinite;
+
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
 }
 
 body {
@@ -24,4 +47,20 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
   scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-highlight);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
 }
